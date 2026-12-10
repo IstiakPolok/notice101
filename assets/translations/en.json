@@ -1,0 +1,64 @@
+{
+  "app_title": "Notices",
+  "mark_all_read": "Mark all read",
+  "badge_new": "New",
+  "unread_count": "{count} unread",
+  "filters": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "empty": {
+    "no_notices_title": "No notices yet",
+    "no_notices_subtitle": "New notices from your school show up here",
+    "all_caught_up_title": "You're all caught up",
+    "all_caught_up_subtitle": "No unread notices left right now",
+    "no_category_title": "No notices in this category",
+    "no_category_subtitle": "Try switching to another filter"
+  },
+  "error": {
+    "load_failed_title": "Couldn't load notices",
+    "load_failed_subtitle": "Check your connection and try again.",
+    "retry": "Retry",
+    "retry_upper": "RETRY"
+  },
+  "snackbar": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_unread_failed": "Couldn't mark as unread",
+    "mark_all_failed": "Couldn't mark all as read",
+    "marked_as_read": "Marked as read",
+    "marked_as_unread": "Marked as unread",
+    "marked_all_read": "All notices marked as read",
+    "undo": "UNDO",
+    "attachment_open_failed": "Couldn't open attachment"
+  },
+  "swipe": {
+    "mark_read": "Mark read",
+    "mark_unread": "Mark unread"
+  },
+  "attachment": {
+    "view_attachment": "Open attachment"
+  },
+  "settings": {
+    "switch_language": "Switch language",
+    "toggle_theme": "Toggle theme",
+    "language_toggle_label": "বাংলা"
+  },
+  "debug": {
+    "menu_title": "Mock API controls",
+    "menu_subtitle": "Trigger one-time failures to test error and rollback states",
+    "fail_next_load": "Fail next load once",
+    "fail_next_save": "Fail next save once",
+    "empty_next_load": "Return empty list once",
+    "reset_read_state": "Reset saved read state",
+    "reset_done": "Read state reset. Pull to refresh."
+  },
+  "a11y": {
+    "unread_notice": "Unread notice",
+    "read_notice": "Read notice",
+    "expanded": "Expanded",
+    "collapsed": "Collapsed"
+  }
+}

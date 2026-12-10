@@ -1,0 +1,64 @@
+{
+  "app_title": "নোটিশ",
+  "mark_all_read": "সব পঠিত করুন",
+  "badge_new": "নতুন",
+  "unread_count": "{count}টি অপঠিত",
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "empty": {
+    "no_notices_title": "এখনো কোনো নোটিশ নেই",
+    "no_notices_subtitle": "স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "all_caught_up_title": "সব নোটিশ পড়া হয়ে গেছে",
+    "all_caught_up_subtitle": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই",
+    "no_category_title": "এই বিভাগে কোনো নোটিশ নেই",
+    "no_category_subtitle": "অন্য ফিল্টার বেছে নিয়ে দেখুন"
+  },
+  "error": {
+    "load_failed_title": "নোটিশ লোড করা যায়নি",
+    "load_failed_subtitle": "আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন",
+    "retry_upper": "আবার চেষ্টা"
+  },
+  "snackbar": {
+    "mark_read_failed": "পঠিত হিসেবে সংরক্ষণ করা যায়নি",
+    "mark_unread_failed": "অপঠিত হিসেবে সংরক্ষণ করা যায়নি",
+    "mark_all_failed": "সবগুলো পঠিত করা যায়নি",
+    "marked_as_read": "পঠিত হিসেবে চিহ্নিত হয়েছে",
+    "marked_as_unread": "অপঠিত হিসেবে চিহ্নিত হয়েছে",
+    "marked_all_read": "সব নোটিশ পঠিত করা হয়েছে",
+    "undo": "বাতিল",
+    "attachment_open_failed": "সংযুক্তি খোলা যায়নি"
+  },
+  "swipe": {
+    "mark_read": "পঠিত করুন",
+    "mark_unread": "অপঠিত করুন"
+  },
+  "attachment": {
+    "view_attachment": "সংযুক্তি খুলুন"
+  },
+  "settings": {
+    "switch_language": "ভাষা পরিবর্তন করুন",
+    "toggle_theme": "থিম পরিবর্তন করুন",
+    "language_toggle_label": "EN"
+  },
+  "debug": {
+    "menu_title": "মক এপিআই নিয়ন্ত্রণ",
+    "menu_subtitle": "ত্রুটি ও রোলব্যাক অবস্থা পরীক্ষা করতে একবারের জন্য ব্যর্থতা চালু করুন",
+    "fail_next_load": "পরের লোড একবার ব্যর্থ করুন",
+    "fail_next_save": "পরের সেভ একবার ব্যর্থ করুন",
+    "empty_next_load": "পরের লোডে খালি তালিকা দেখান",
+    "reset_read_state": "সংরক্ষিত পঠিত অবস্থা রিসেট করুন",
+    "reset_done": "পঠিত অবস্থা রিসেট হয়েছে। রিফ্রেশ করুন।"
+  },
+  "a11y": {
+    "unread_notice": "অপঠিত নোটিশ",
+    "read_notice": "পঠিত নোটিশ",
+    "expanded": "বিস্তারিত খোলা",
+    "collapsed": "সংক্ষিপ্ত"
+  }
+}
