@@ -219,6 +219,7 @@ class NoticesScreen extends ConsumerWidget {
   void _openOptionsSheet(BuildContext context, WidgetRef ref) {
     showModalBottomSheet<void>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: false,
       backgroundColor: context.appColors.surface,
       shape: RoundedRectangleBorder(

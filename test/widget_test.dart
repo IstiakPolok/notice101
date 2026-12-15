@@ -14,6 +14,7 @@ import 'package:notice101/features/notices/data/datasources/notices_local_storag
 import 'package:notice101/features/notices/data/repositories/notices_repository_impl.dart';
 import 'package:notice101/features/notices/domain/repositories/notices_debug_controls.dart';
 import 'package:notice101/features/notices/domain/repositories/notices_repository.dart';
+import 'package:notice101/features/notices/presentation/widgets/notices_options_sheet.dart';
 import 'package:notice101/features/notices/presentation/widgets/notices_skeleton_list.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -189,4 +190,29 @@ void main() {
     // Unread count rolled back to 2.
     expect(find.text('2'), findsWidgets);
   });
+
+  testWidgets(
+    'toggling theme in options sheet updates theme and closes sheet',
+    (tester) async {
+      await pumpNoticeApp(tester);
+      await tester.pumpAndSettle();
+
+      final initialBrightness = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).brightness;
+
+      await tester.tap(find.byIcon(Icons.tune_rounded));
+      await tester.pumpAndSettle();
+      expect(find.byType(NoticesOptionsSheet), findsOneWidget);
+
+      await tester.tap(find.text('Toggle theme'));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(NoticesOptionsSheet), findsNothing);
+      final updatedBrightness = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).brightness;
+      expect(updatedBrightness, isNot(initialBrightness));
+    },
+  );
 }

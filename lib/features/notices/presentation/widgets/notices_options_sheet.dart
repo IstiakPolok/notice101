@@ -26,7 +26,7 @@ class _NoticesOptionsSheetState extends ConsumerState<NoticesOptionsSheet> {
     final isBangla = context.locale.languageCode == 'bn';
 
     return SafeArea(
-      child: Padding(
+      child: SingleChildScrollView(
         padding: EdgeInsets.fromLTRB(
           spacing.lg,
           spacing.sm,
@@ -69,9 +69,12 @@ class _NoticesOptionsSheetState extends ConsumerState<NoticesOptionsSheet> {
                 SizedBox(width: spacing.md),
                 Expanded(
                   child: OutlinedButton.icon(
-                    onPressed: () => ref
-                        .read(appThemeModeProvider.notifier)
-                        .toggle(Theme.of(context).brightness),
+                    onPressed: () {
+                      ref
+                          .read(appThemeModeProvider.notifier)
+                          .toggle(Theme.of(context).brightness);
+                      Navigator.of(context).pop();
+                    },
                     icon: Icon(
                       isDark
                           ? Icons.light_mode_outlined
