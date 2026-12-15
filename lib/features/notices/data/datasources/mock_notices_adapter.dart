@@ -5,6 +5,8 @@ import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
 
 import '../../domain/repositories/notices_debug_controls.dart';
+import 'internet_reachability_stub.dart'
+    if (dart.library.io) 'internet_reachability_io.dart';
 import 'notices_local_storage.dart';
 
 const _mockAssetPath = 'assets/mock/notices.json';
@@ -51,12 +53,18 @@ class MockNoticesAdapter implements HttpClientAdapter, NoticesDebugControls {
   static Future<bool> _defaultOfflineCheck() async {
     try {
       final results = await Connectivity().checkConnectivity();
-      return results.isEmpty ||
-          results.every((r) => r == ConnectivityResult.none);
+      if (results.isEmpty ||
+          results.every((r) => r == ConnectivityResult.none)) {
+        return true;
+      }
     } catch (_) {
-      // Fall back to online when running in headless tests without plugins.
-      return false;
+      // Headless tests or unsupported platforms fall through to reachability.
     }
+
+    // Interface up does not guarantee internet (e.g. Wi-Fi with no internet
+    // or emulator host offline), so verify actual DNS reachability.
+    final reachable = await hasDnsReachability();
+    return !reachable;
   }
 
   @override

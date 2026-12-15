@@ -73,10 +73,11 @@ All prompts, manual adjustments, and verification steps are documented sequentia
 
 ## Screenshots & Demo Recording
 
-Add your captured phone screenshots and 30-second screen recording inside a `docs/media/` folder before submitting:
-- Notices list (light & dark, English & Bangla)
-- Notice expanded in place
-- Loading skeleton state
-- Empty state & *"You're all caught up"*
-- Error state & Save failed (rollback) snackbar
-- 30-second screen recording
+- **30-second screen recording:** [demo_30s.mp4](docs/media/demo_30s.mp4)
+
+| | | |
+| --- | --- | --- |
+| ![Screen 1](docs/media/screen%20(1).jpeg) | ![Screen 2](docs/media/screen%20(2).jpeg) | ![Screen 3](docs/media/screen%20(3).jpeg) |
+| ![Screen 4](docs/media/screen%20(4).jpeg) | ![Screen 5](docs/media/screen%20(5).jpeg) | ![Screen 6](docs/media/screen%20(6).jpeg) |
+| ![Screen 7](docs/media/screen%20(7).jpeg) | ![Screen 8](docs/media/screen%20(8).jpeg) | ![Screen 9](docs/media/screen%20(9).jpeg) |
+| ![Screen 10](docs/media/screen%20(10).jpeg) | | |
